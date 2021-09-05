@@ -27,18 +27,18 @@ One mirror site has two ways of providing mirrorz.json
 
 Namely the mirror site exposes one single url for MirrorZ to use.
 
-* To enable dynamic frontend, add the url in `/src/config/upstream.ts` and [enable CORS for mirrorz.org](https://github.com/tuna/mirrorz/pull/60#issuecomment-884801035)
-* To enable static frontend and oh-my-mirrorz.py, add the url in `/src/config/mirrors.js`
-* To enable monitor, add the url in `/monitor/main.js`
+* To enable dynamic frontend, add the url in [mirrorz-config/config/mirrorz.org.json:upstream_mirrors](https://github.com/mirrorz-org/mirrorz-config) and [enable CORS for mirrorz.org](https://github.com/tuna/mirrorz/pull/60#issuecomment-884801035)
+* To enable static frontend and oh-my-mirrorz.py, add the url in [mirrorz-config/config/mirrorz.org.json:mirrors](https://github.com/mirrorz-org/mirrorz-config)
+* To enable monitor, add the url in [mirrorz-config/config/mirrorz.org.json:monitor_mirrors](https://github.com/mirrorz-org/mirrorz-config)
 
 #### Provide a `parser` to MirrorZ
 
-A [parser](https://github.com/tuna/mirrorz/tree/master/src/parser) transforms their data (e.g. tunasync.json) to mirrorz.json.
+A [parser](https://github.com/mirrorz-org/mirrorz-parser) transforms their data (e.g. tunasync.json) to mirrorz.json.
 
-Once mirrorz.json is provided in `/src/parser/`,
-* To enable dynamic frontend, add the parser in `src/config/upstream.ts` and [enable CORS for mirrorz.org](https://github.com/tuna/mirrorz/pull/60#issuecomment-884801035) on the data the mirror site provides
-* To enable static frontend and oh-my-mirrorz.py, add the parser in `/scripts/legacy/update.js`. MirrorZ would periodically generate a mirrorz.json.
-* To enable monitor, add the parser in `/monitor/main.js`
+Once mirrorz.json is provided in `mirrorz-parser`,
+* To enable dynamic frontend, add the parser in [mirrorz-config/config/mirrorz.org.json:upstream_parser](https://github.com/mirrorz-org/mirrorz-config) and [enable CORS for mirrorz.org](https://github.com/tuna/mirrorz/pull/60#issuecomment-884801035) on the data the mirror site provides
+* To enable static frontend and oh-my-mirrorz.py, add the parser in [mirrorz-config/config/mirrorz.org.json:mirrors_legacy](https://github.com/mirrorz-org/mirrorz-config). MirrorZ would periodically generate a mirrorz.json.
+* To enable monitor, add the parser in [mirrorz-config/config/mirrorz.org.json:monitor_parser](https://github.com/mirrorz-org/mirrorz-config)
 
 ### mirrorz.d.json
 
