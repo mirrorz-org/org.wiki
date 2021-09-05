@@ -35,7 +35,7 @@ Namely the mirror site exposes one single url for MirrorZ to use.
 
 A [parser](https://github.com/mirrorz-org/mirrorz-parser) transforms their data (e.g. tunasync.json) to mirrorz.json.
 
-Once mirrorz.json is provided in `mirrorz-parser`,
+Once a parser is provided in `mirrorz-parser`,
 * To enable dynamic frontend, add the parser in [mirrorz-config/config/mirrorz.org.json:upstream_parser](https://github.com/mirrorz-org/mirrorz-config) and [enable CORS for mirrorz.org](https://github.com/tuna/mirrorz/pull/60#issuecomment-884801035) on the data the mirror site provides
 * To enable static frontend and oh-my-mirrorz.py, add the parser in [mirrorz-config/config/mirrorz.org.json:mirrors_legacy](https://github.com/mirrorz-org/mirrorz-config). MirrorZ would periodically generate a mirrorz.json.
 * To enable monitor, add the parser in [mirrorz-config/config/mirrorz.org.json:monitor_parser](https://github.com/mirrorz-org/mirrorz-config)
