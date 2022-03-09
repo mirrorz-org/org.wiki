@@ -35,15 +35,17 @@ Namely the mirror site exposes one single url for MirrorZ to use.
 
 A [parser](https://github.com/mirrorz-org/mirrorz-parser) transforms their data (e.g. tunasync.json) to mirrorz.json.
 
-Once a parser is provided in `mirrorz-parser`,
+Once a parser is provided in `mirrorz-parser`, 
 * To enable dynamic frontend, add the parser in [mirrorz-config/config/mirrorz.org.json:upstream_parser](https://github.com/mirrorz-org/mirrorz-config) and [enable CORS for mirrorz.org](https://github.com/tuna/mirrorz/pull/60#issuecomment-884801035) on the data the mirror site provides
 * To enable static frontend and oh-my-mirrorz.py, add the parser in [mirrorz-config/config/mirrorz.org.json:mirrors_legacy](https://github.com/mirrorz-org/mirrorz-config). MirrorZ would periodically generate a mirrorz.json.
 * To enable monitor, add the parser in [mirrorz-config/config/mirrorz.org.json:monitor_parser](https://github.com/mirrorz-org/mirrorz-config)
 
 ### mirrorz.d.json
 
-This is an extension to mirrorz.json. Currently it needs much review and revision from mirror sites, devs and users.
+This is an extension to mirrorz.json. It is defined at <https://github.com/mirrorz-org/mirrorz-302#mirrorzdjson> and hosted at <https://github.com/mirrorz-org/mirrorz-d-extension>.
 
-This is part of the milestone of mirrors.edu.cn
+This enables the user to use redirection provided by mirrorz. Namely when they are substituting sources, they can just use the domain name of mirrorz.
+
+Currently there are two instances running this service: <https://mirrors.cernet.edu.cn> and <https://mirrors.cngi.edu.cn>
 
 By providing this file, mirror site is aware of potential traffic being redirected to them.
