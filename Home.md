@@ -1,3 +1,5 @@
+**Please read https://github.com/mirrorz-org/org/tree/master/docs for latest version -- this wiki is no longer updated.**
+
 Welcome to MirrorZ wiki! In this wiki, the design of MirrorZ is explained.
 
 ## For end user
